@@ -1,0 +1,13 @@
+.container {
+  height: 150px;
+  display: flex;
+  background-color: cyan;
+  flex-direction: column;
+}
+
+.box {
+  width: 30%;
+  background-color: rgb(150, 150, 202);
+  border: 1px solid rgb(104, 26, 26);
+  flex-shrink: 3;
+}

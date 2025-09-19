@@ -1,0 +1,13 @@
+.box {
+    background-color: rgb(11, 235, 97);
+    border: 2px solid black;
+  }
+  .container {
+    height: 200px;
+    display: flex;
+    background-color: rgb(115, 86, 196);
+    
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+  }

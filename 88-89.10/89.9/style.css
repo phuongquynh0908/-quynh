@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+}
+
+.box {
+  flex: 1;
+}
+.box1 {
+  background-color: rgb(7, 94, 94);
+}
+
+.box2 {
+  background-color: rgb(160, 8, 8);
+  order: 1;
+}
+
+.box3 {
+  background-color: rgb(196, 74, 100);
+  order: 2;
+}
+
+.box4 {
+  background-color: green;
+}

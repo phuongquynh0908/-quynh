@@ -1,0 +1,16 @@
+.container {
+  height: 150px;
+  display: flex;
+  background-color: rgb(123, 230, 146);
+  align-items: flex-start;
+}
+
+.box {
+  background-color: rgb(221, 162, 95);
+  border: 1px solid rgb(104, 23, 23);
+}
+
+.box2,
+.box3 {
+  align-self: flex-end;
+}
